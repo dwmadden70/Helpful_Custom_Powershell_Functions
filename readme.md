@@ -19,4 +19,24 @@ A PowerShell function that checks whether specified programs are installed on Wi
 - No admin privileges required
 - Works in PowerShell 5.1 and 7+
 
+## Functions Section
+
+### Edit-UserProfile
+
+#### Summary
+A PowerShell function that checks whether Notepad++ is installed. If so, it will load the user
+profile, otherwise, it will use Notepad.
+
+- No admin privileges required
+- Works in PowerShell 5.1 and 7+
+
+### Remove-GhostPnpDevices
+
+#### Summary
+Lists all true ghost PNP devices. User needs to confirm and asked to create a restore point.
+If the restore point cannot be created it stops the execution.
+
+- Admin privileges required
+- Works in PowerShell 5.1 and 7+
+
 
