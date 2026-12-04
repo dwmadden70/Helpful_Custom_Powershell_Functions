@@ -19,8 +19,6 @@ A PowerShell function that checks whether specified programs are installed on Wi
 - No admin privileges required
 - Works in PowerShell 5.1 and 7+
 
-## Functions Section
-
 ### Edit-UserProfile
 
 #### Summary

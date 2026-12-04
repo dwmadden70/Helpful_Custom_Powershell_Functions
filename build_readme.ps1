@@ -21,6 +21,9 @@ $subdirs = Get-ChildItem -Path $PSScriptRoot -Directory |
 $sb = [System.Text.StringBuilder]::new()
 [void]$sb.AppendLine($projectSummary)
 
+[void]$sb.AppendLine("## Functions Section")
+[void]$sb.AppendLine("")
+
 foreach ($dir in $subdirs) {
     $readmeFile = Get-ChildItem -Path $dir.FullName -File -Filter "readme.md" | Select-Object -First 1
     if (-not $readmeFile) { continue }
@@ -41,8 +44,6 @@ foreach ($dir in $subdirs) {
     }
 
     # Add a section header for each folder
-    [void]$sb.AppendLine("## Functions Section")
-    [void]$sb.AppendLine("")
     [void]$sb.AppendLine($title)
     [void]$sb.AppendLine("")
     if ($summary) {
